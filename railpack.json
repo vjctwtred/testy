@@ -14,6 +14,7 @@
   },
   "deploy": {
     "aptPackages": ["curl", "unzip", "ca-certificates"],
+    "inputs": [{ "step": "build", "include": ["."] }],
     "startCommand": "sh start.sh"
   }
 }
