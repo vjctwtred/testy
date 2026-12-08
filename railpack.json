@@ -16,8 +16,7 @@
     }
   },
   "deploy": {
-    "aptPackages": ["curl", "unzip", "ca-certificates"],
-    "inputs": [{ "step": "build", "include": ["."] }],
+    "aptPackages": ["curl", "unzip", "ca-certificates", "libc6"],
     "startCommand": "sh start.sh"
   }
 }
