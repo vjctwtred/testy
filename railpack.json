@@ -8,7 +8,10 @@
       "commands": [
         "cd frontend && npm ci && npm run build && cd ..",
         "CGO_ENABLED=1 go build -o x-ui .",
-        "go build -o gateway-bin ./gateway"
+        "go build -o gateway-bin ./gateway",
+        "mkdir -p bin && curl -sfL -o /tmp/xray.zip https://github.com/XTLS/Xray-core/releases/download/v26.7.28/Xray-linux-64.zip && cd bin && unzip -o /tmp/xray.zip && mv xray xray-linux-amd64 && chmod +x xray-linux-amd64 && cd ..",
+        "curl -sfL -o bin/geoip.dat https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geoip.dat || true",
+        "curl -sfL -o bin/geosite.dat https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/geosite.dat || true"
       ]
     }
   },
