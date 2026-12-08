@@ -7,7 +7,7 @@
     "build": {
       "commands": [
         "cd frontend && npm ci && npm run build && cd ..",
-        "CGO_ENABLED=1 go build -ldflags \"-w -s\" -o x-ui .",
+        "CGO_ENABLED=1 go build -o x-ui .",
         "go build -o gateway-bin ./gateway"
       ]
     }
